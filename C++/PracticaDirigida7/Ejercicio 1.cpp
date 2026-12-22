@@ -1,4 +1,4 @@
-/*	Escriba un programa que cree un vector din·mico de enteros, inserte 
+/*	Escriba un programa que cree un vector din√°mico de enteros, inserte 
 	cinco valores usando push_back() y luego los muestre en pantalla. 	*/
 
 #include <iostream>
