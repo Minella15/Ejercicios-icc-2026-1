@@ -1,5 +1,5 @@
 /*	Pide 3 notas (0-20) y sus respectivos pesos (suman 100). Calcula promedio
-	y dice si aprueba (=11). Si la nota más baja es ¡8, muestra “riesgo de desaprobación”. Ej: (12,30),
+	y dice si aprueba (=11). Si la nota mÃ¡s baja es Â¡8, muestra â€œriesgo de desaprobaciÃ³nâ€. Ej: (12,30),
 	(10,30), (15,40) ? promedio 12.6, aprobado.		*/
 
 
