@@ -1,7 +1,5 @@
 /*	Escriba un programa que declare dos variables reales, les asigne valores y muestre en pantalla:
-		la suma,
-		la resta,
-		el producto. 	*/
+	la suma, resta y el producto. 	*/
 
 #include <iostream>
 using namespace std;
