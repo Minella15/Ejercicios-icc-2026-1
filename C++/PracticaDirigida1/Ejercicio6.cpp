@@ -1,4 +1,4 @@
-//	Escriba un programa que muestre en pantalla los números del 1 al 5, cada uno en una línea distinta, utilizando únicamente instrucciones de salida.
+//	Escriba un programa que muestre en pantalla los nÃºmeros del 1 al 5, cada uno en una lÃ­nea distinta, utilizando Ãºnicamente instrucciones de salida.
 
 #include <iostream>
 
