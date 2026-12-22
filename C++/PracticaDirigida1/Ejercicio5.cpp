@@ -1,7 +1,7 @@
-/*	Escriba un programa que imprima su horario ficticio de clases usando varias líneas de salida. Por ejemplo:
-	Lunes : Introducción a la ciencia de la computación
-	Martes : Matemática básica
-	Miércoles: Cálculo I 			*/
+/*	Escriba un programa que imprima su horario ficticio de clases usando varias lÃ­neas de salida. Por ejemplo:
+	Lunes : IntroducciÃ³n a la ciencia de la computaciÃ³n
+	Martes : MatemÃ¡tica bÃ¡sica
+	MiÃ©rcoles: CÃ¡lculo I 			*/
 
 #include <iostream>
 #include <string>
@@ -11,17 +11,17 @@ int main( )
 {
 	string l, ma, mi, j, v, s;
 	
-    cout << "¿Que curso llevas el lunes? ";
+    cout << "Â¿Que curso llevas el lunes? ";
     getline(cin, l);
-    cout << "¿Que curso llevas el martes? ";
+    cout << "Â¿Que curso llevas el martes? ";
     getline(cin, ma);
-    cout << "¿Que curso llevas el miercoles? ";
+    cout << "Â¿Que curso llevas el miercoles? ";
     getline(cin, mi);
-    cout << "¿Que curso llevas el jueves? ";
+    cout << "Â¿Que curso llevas el jueves? ";
     getline(cin, j);
-    cout << "¿Que curso llevas el viernes? ";
+    cout << "Â¿Que curso llevas el viernes? ";
     getline(cin, v);
-    cout << "¿Que curso llevas el sabado? ";
+    cout << "Â¿Que curso llevas el sabado? ";
     getline(cin, s);
     
     cout << "\nEntonces su horario es el siguiente: \n"; //el \n sirve para dar salto de linea y evitar el endl
