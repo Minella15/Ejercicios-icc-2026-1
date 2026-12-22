@@ -1,5 +1,5 @@
 /*	Escriba un programa que muestre en pantalla el mensaje:
-		Bienvenido al curso de Introducción a la ciencia de la computación	*/
+		Bienvenido al curso de IntroducciÃ³n a la ciencia de la computaciÃ³n	*/
 
 #include <iostream>
 using namespace std;
