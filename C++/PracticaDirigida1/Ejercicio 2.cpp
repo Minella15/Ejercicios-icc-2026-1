@@ -1,4 +1,4 @@
-/*	Escriba un programa que imprima en líneas separadas su:
+/*	Escriba un programa que imprima en lÃ­neas separadas su:
 		nombre completo,
 		escuela profesional,
 		universidad.	*/
