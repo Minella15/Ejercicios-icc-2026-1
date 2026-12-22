@@ -1,6 +1,6 @@
 /*	Escriba un programa que almacene su edad en una variable entera y la muestre con un mensaje descriptivo. 
 	Ejemplo:
-			Mi edad es: 20 años		*/
+			Mi edad es: 20 aÃ±os		*/
 
 #include <iostream>
 using namespace std;
@@ -11,6 +11,6 @@ int main( )
 	cout << "Ingrese su edad: ";
     cin >> n;
 
-    cout << "\nMi edad es: " << n << " años";
+    cout << "\nMi edad es: " << n << " aÃ±os";
 }
 
