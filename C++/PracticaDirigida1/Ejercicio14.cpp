@@ -1,4 +1,4 @@
-//	Escriba un programa que lea dos números enteros ingresados por el usuario y muestre su suma.
+//	Escriba un programa que lea dos nÃºmeros enteros ingresados por el usuario y muestre su suma.
 
 #include <iostream>
 using namespace std;
