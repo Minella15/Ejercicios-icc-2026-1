@@ -1,4 +1,4 @@
-// Escriba un programa que declare un array de 5 números enteros, asigne valores manualmente y los muestre en pantalla.
+// Escriba un programa que declare un array de 5 nÃºmeros enteros, asigne valores manualmente y los muestre en pantalla.
 
 #include <iostream>
 using namespace std;
