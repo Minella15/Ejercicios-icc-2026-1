@@ -1,4 +1,4 @@
-// Escriba un programa que muestre en pantalla los números del 1 al 20 utilizando un bucle while.
+// Escriba un programa que muestre en pantalla los nÃºmeros del 1 al 20 utilizando un bucle while.
 
 #include <iostream>
 using namespace std;
