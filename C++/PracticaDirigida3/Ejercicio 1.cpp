@@ -1,4 +1,4 @@
-// Escriba un programa que lea un número entero y determine si es positivo, negativo o cero.
+// Escriba un programa que lea un nÃºmero entero y determine si es positivo, negativo o cero.
 
 #include <iostream>
 using namespace std;
