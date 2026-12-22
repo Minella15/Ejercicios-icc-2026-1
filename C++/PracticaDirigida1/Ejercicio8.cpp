@@ -1,4 +1,4 @@
-//	Escriba un programa que muestre un pequeño dibujo utilizando caracteres, por ejemplo una casa, un triángulo o un rectángulo.
+//	Escriba un programa que muestre un pequeÃ±o dibujo utilizando caracteres, por ejemplo una casa, un triÃ¡ngulo o un rectÃ¡ngulo.
 
 #include <iostream>
 
@@ -8,7 +8,7 @@ int main( )
 {
     cout << "    ______      \n"; //el \n sirve para dar salto de linea y evitar el endl
     cout << "   /      \\     \n"; //el uso de doble diagonal se debe a que uno solo significa que se espera un comando,
-    cout << "  /________\\    \n"; //pero al poner 2 es para indicar que solo es un caracter más
+    cout << "  /________\\    \n"; //pero al poner 2 es para indicar que solo es un caracter mÃ¡s
     cout << "  |        |    \n";
     cout << "  |   __   |    \n";
     cout << "  |  |  |  |    \n";
