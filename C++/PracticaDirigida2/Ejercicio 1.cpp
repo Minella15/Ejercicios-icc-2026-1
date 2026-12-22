@@ -24,7 +24,7 @@ int main( )
 	getline(cin, n);
 
 		
-	cout << "\nUsted brindó los siguientes datos:\n";
+	cout << "\nUsted brindÃ³ los siguientes datos:\n";
 	cout << a << "\n"; //el \n sirve para dar salto de linea
 	cout << b << "\n";
 	cout << x << "\n";
