@@ -1,4 +1,4 @@
-//	Escriba un programa que lea un número entero e imprima su cuadrado y su cubo.
+//	Escriba un programa que lea un nÃºmero entero e imprima su cuadrado y su cubo.
 
 #include <iostream>
 using namespace std;
